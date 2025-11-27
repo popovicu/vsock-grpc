@@ -2,7 +2,7 @@
 
 A simple gRPC client-server application demonstrating communication over vsock (VM sockets) between a host and guest VM.
 
-**This repo is mainly meant to accompany the blog post at http://localhost:3000/posts/how-to-use-linux-vsock-for-fast-vm-communication**
+**This repo is mainly meant to accompany the blog post at https://popovicu.com/posts/how-to-use-linux-vsock-for-fast-vm-communication**
 
 ## Overview
 
