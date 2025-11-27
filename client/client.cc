@@ -44,7 +44,6 @@ int main() {
   // Client running on host, connecting to VM server
   // vsock:3:9999 means connect to CID 3 (guest VM) on port 9999
   // CID 3 is an example - adjust based on your VM's actual CID
-  // To find VM's CID: from inside the VM, run: cat /sys/devices/virtual/misc/vsock/vsock/cid
   std::string server_address("vsock:3:9999");
 
   VsockClient client(
