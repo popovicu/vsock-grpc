@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package popovicu_vsock;
+
+service VsockService {
+  rpc Addition(AdditionRequest) returns (AdditionResponse) {}
+}
+
+message AdditionRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+message AdditionResponse {
+  int32 c = 1;
+}
